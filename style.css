@@ -36,6 +36,19 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+.header {
+  display: flex;
+  align-items: center;   /* centraliza verticalmente o input com a imagem */
+  gap: 40px;             /* espaço entre input e logo */
+}
+
+.header-content input {
+  padding: 8px 12px;
+  width: 350px;
+  border-radius: 4px;
+  border-color: black;
+}
+
 /* Top logo area */
 .logo {
   background: transparent;
@@ -43,7 +56,8 @@ body {
 }
 
 .logo img {
-  display: block
+  display: block;
+  border-radius: 10px;
 }
 
 /* thin horizontal bar like Wikipedia */
@@ -344,6 +358,15 @@ a:focus {
   }
 
   .footer-text {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
     max-width: 100%;
   }
 }
